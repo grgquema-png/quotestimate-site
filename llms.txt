@@ -34,6 +34,11 @@
   standards checks as every other import. DXF files are read natively; DWG
   files are converted with the free ODA File Converter. PDF and OCR import
   remain available.
+- New in v1.0.24: pipe weld positions 1G Rotating, 2G Fixed, 5G Fixed,
+  6G Inclined, and 6GR Restricted, plus structural weld joint types
+  (Butt, Lap, T, Corner, Edge, Slot (Plug), Flange, Groove, and
+  Edge-Flange), each with its own productivity factor across the US,
+  Canada, Australia, and Middle East rate profiles.
 - New in v1.0.20: a Basis of Estimate page that builds itself from
   the estimate — AACE 18R-97 estimate class and accuracy range, BOM
   source, scope included and excluded, assumptions, and commercial
